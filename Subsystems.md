@@ -16,3 +16,6 @@
   - Requirements
     - Raise
     - Lower
+  - Arguments
+    - Solenoid object or port number
+    - Button to trigger
