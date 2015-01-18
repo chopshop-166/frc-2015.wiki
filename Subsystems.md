@@ -1,14 +1,18 @@
 - Lift
-  - Move up
-  - Move down
-  - Stop
+  - Requirements
+    - Move up
+    - Move down
+    - Stop
 - Claw
-  - Open
-  - Close
+  - Requirements
+    - Open
+    - Close
 - Drive
-  - Autonomous Drive
-  - Tele-op Drive
-  - Drive Straight
+  - Requirements
+    - Autonomous Drive
+    - Tele-op Drive
+    - Drive Straight
 - Wing (Left and Right)
-  - Raise
-  - Lower
+  - Requirements
+    - Raise
+    - Lower
