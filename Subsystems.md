@@ -17,4 +17,4 @@
     - Raise
     - Lower
   - Arguments
-    - Solenoid object or port number
+    - Solenoid object
