@@ -3,10 +3,14 @@
     - Move up
     - Move down
     - Stop
+  -Arguments
+    - Motor Object
 - Claw
   - Requirements
     - Open
     - Close
+  -Arguments
+    -Solenoid Object
 - Drive
   - Requirements
     - Autonomous Drive
