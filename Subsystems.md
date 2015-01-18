@@ -9,9 +9,6 @@
   - Autonomous Drive
   - Tele-op Drive
   - Drive Straight
-- LeftWing
-  - Raise
-  - Lower
-- RightWing
+- Wing
   - Raise
   - Lower
