@@ -26,15 +26,15 @@
   - Requirements
     - Open
     - Close
-  -Arguments
-    -Solenoid Object
-  -Sensors
+  - Arguments
+    - Solenoid Object
+  - Sensors
 - Drive
   - Requirements
     - Autonomous Drive
     - Tele-op Drive
     - Drive Straight
-  -Sensors
+  - Sensors
     - Encoders on all four wheels
     - Gyro
     - Limit switch to detect front collision
@@ -45,4 +45,4 @@
     - Lower
   - Arguments
     - Solenoid object
-  -Sensors
+  - Sensors
