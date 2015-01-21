@@ -1,24 +1,48 @@
-- Lift
+- RC Lift
   - Requirements
     - Move up
     - Move down
     - Stop
   -Arguments
     - Motor Object
+  -Sensors
+    - Limit switch at top
+    - Limit switch at bottom
+    - "Is the thing here?" sensors
+    - Collision switch?
+- Tote Lift
+  - Requirements
+    - Move up
+    - Move down
+    - Stop
+  - Arguments
+    - Motor Object
+  - Sensors
+    - Limit switch at top
+    - Limit switch at bottom
+    - "Is the thing here?" sensors
+    - Collision switch?
 - Claw
   - Requirements
     - Open
     - Close
   -Arguments
     -Solenoid Object
+  -Sensors
 - Drive
   - Requirements
     - Autonomous Drive
     - Tele-op Drive
     - Drive Straight
+  -Sensors
+    - Encoders on all four wheels
+    - Gyro
+    - Limit switch to detect front collision
+    - Built in accelerometer
 - Wing (Left and Right)
   - Requirements
     - Raise
     - Lower
   - Arguments
     - Solenoid object
+  -Sensors
