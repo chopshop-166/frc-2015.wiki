@@ -3,9 +3,9 @@
     - Move up
     - Move down
     - Stop
-  -Arguments
+  - Arguments
     - Motor Object
-  -Sensors
+  - Sensors
     - Limit switch at top
     - Limit switch at bottom
     - "Is the thing here?" sensors
