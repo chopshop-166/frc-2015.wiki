@@ -1,4 +1,4 @@
-- RC Lift
+- RC Lift: Logan N.
   - Requirements
     - Move up
     - Move down
@@ -10,7 +10,7 @@
     - Limit switch at bottom
     - "Is the thing here?" sensors
     - Collision switch?
-- Tote Lift
+- Tote Lift: Dan M.
   - Requirements
     - Move up
     - Move down
@@ -22,14 +22,14 @@
     - Limit switch at bottom
     - "Is the thing here?" sensors
     - Collision switch?
-- Claw
+- Claw: Ian and Austin R.
   - Requirements
     - Open
     - Close
   - Arguments
     - Solenoid Object
   - Sensors
-- Drive
+- Drive: Matt and Andrew
   - Requirements
     - Autonomous Drive
     - Tele-op Drive
@@ -39,7 +39,7 @@
     - Gyro
     - Limit switch to detect front collision
     - Built in accelerometer
-- Wing (Left and Right)
+- Wing (Left and Right): Austin B. and Logan B.
   - Requirements
     - Raise
     - Lower
