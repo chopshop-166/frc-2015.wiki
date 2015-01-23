@@ -1,0 +1,7 @@
+| Claw         | ToteLift                   | RCLift                     | Drive        | Auto           | Wings           |
+|--------------+----------------------------+----------------------------+--------------+----------------+-----------------|
+| Ian, AustinR | Dan                        | LoganNo                    | Matt, Andrew | Matt, Andrew   | LoganB, AustinB |
+| open/close   | encoder for position/speed | encoder for position/speed | drive        | command groups | up/down         |
+| very simple  | complicated                | complicated                | PID          | drive          | simple          |
+|              | PID                        | PID                        | Auto         |                |                 |
+
